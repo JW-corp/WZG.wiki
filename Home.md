@@ -27,3 +27,7 @@ Reweight와 m(lllA) 를 사용한다는점이 가장 큰 차이점.
   - Reweight 몇개를 넣어서 M(lllA) distribution에 함께 보여준다.
 
 
+## FakePhoton Analysis
+
+ 1. FakeFraction 을 측정하기 위한 3개의 template 을 만들 수 있는 measurement region Ntuple 을 생성한다. (최근 photon pT < 20 -> 15 로 변동 주의)  
+  
