@@ -5,9 +5,9 @@
 
 ### 2.Analysis
 
-1. Ntuplizer : SMP 와 같은 코드를 이용하면됩니다.  
+2.1 Ntuplizer : SMP 와 같은 코드를 이용하면됩니다.  
 
-2. Plotter
+2.2 Plotter
 
 SMP analysis 코드와 달라진 점 위주로 설명.  
 Reweight와 m(lllA) 를 사용한다는점이 가장 큰 차이점.  
@@ -29,5 +29,11 @@ Reweight와 m(lllA) 를 사용한다는점이 가장 큰 차이점.
 
 ## FakePhoton Analysis
 
- 1. FakeFraction 을 측정하기 위한 3개의 template 을 만들 수 있는 measurement region Ntuple 을 생성한다. (최근 photon pT < 20 -> 15 로 변동 주의)  
-  
+### 1. FakeFraction 을 측정하기 위한 3개의 template 을 만들 수 있는 MR(measurement region) Ntuple 을 생성한다.
+   - (최근 photon pT < 20 -> 15 로 변동 주의)
+
+   - 1.1 Ntuple 을 condorJob 으로 생성하는 코드:  https://github.com/JW-corp/WZG/blob/main/NanoAOD/local_condor_run/run_condor_FakePho.py
+   - 1.2 Ntuple 생성을 위해 post process 하는 코드: https://github.com/JW-corp/WZG/blob/main/NanoAOD/local_condor_run/FakePhoton/CR_full_Template_postproc.py
+
+      - 주의: Module 코드를 같은 디렉토리에서 불러서 쓴다: https://github.com/JW-corp/WZG/blob/main/NanoAOD/local_condor_run/FakePhoton/CR_full_Template_postproc.py#L12
+   - 1.3 Ntuple cut이 들어가는 module 코드: https://github.com/JW-corp/WZG/blob/main/NanoAOD/local_condor_run/FakePhoton/CR_full_Template_Module.py
